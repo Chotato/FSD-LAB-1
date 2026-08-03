@@ -16,4 +16,4 @@ I used Flexbox for 1D components like the nav-bar and aligning items inside proj
 
 While the contact form is visually complete, accessible, and correctly utilizes HTML `<label>` and `input` associations for semantic correctness, it currently lacks a functional backend to process and send email submissions.Additionally, complex interactivity is limited since external frameworks and JavaScript were excluded from this phase to adhere to strict HTML5 and CSS3 constraints.
 
-To view the project locally, open the index.html file in any modern web browser.
+To view the project locally, open the index.html file in any modern web browser, or use the link: https://chotato.github.io/FSD-LAB-1/
