@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sai Sanchay Balaiah, a Computer Science student at NIT Warangal.">
+  <title>Sai Sanchay Balaiah | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#intro" class="logo">Sanchay</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="intro" class="hero">
+      <div class="hero-content">
+        <h1>Sai Sanchay Balaiah</h1>
+        <p class="subtitle">Computer Science Student at NIT Warangal</p>
+        <p class="summary">Aspiring software engineer interested in DSA, OOP, DBMS, Operating Systems, and Compiler Design.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="section-header">
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am a B.Tech student in Computer Science and Engineering at the National Institute of Technology, Warangal, expected to graduate in May 2028.</p>
+          <p>I've interned at Adiyen Technologies (Dhara Project) in collaboration with IIT Hyderabad. I process OCR-scanned heritage texts, building automated scripts to clean and normalize raw data, and contribute to a scalable backend data pipeline.</p>
+          <p>I have solved over 300 DSA problems on platforms like LeetCode and GeeksforGeeks.</p>
+        </div>
+        <div class="skills">
+          <h3>Technical Skills</h3>
+          <ul class="skills-list">
+            <li>C++</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>HTML/CSS</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+            <li>Git</li>
+            <li>React</li>
+            <li>Next.js</li>
+            <li>Firebase</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="section-header">
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid">
+        
+        <article class="project-card">
+          <img src="assets/SQL injection detector.png" alt="Static SQL Injection Detection Compiler" class="project-img" width="400" height="250">
+          <div class="project-content">
+            <h3>Static SQL Injection Detection Compiler</h3>
+            <p class="project-year">2026</p>
+            <p>A static analysis tool built with LLVM and Clang to detect SQL injection vulnerabilities at compile time. It generates LLVM IR and implements taint analysis via fixed-point iteration to trace data flow and identify vulnerable sinks.</p>
+            <ul class="tech-stack">
+              <li>LLVM</li>
+              <li>Clang</li>
+              <li>C++</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/PIPS.jpeg" alt="PIPS homepage showing spending insights" class="project-img" width="400" height="250">
+          <div class="project-content">
+            <h3>PIPS (Personal Income and Payment Stats)</h3>
+            <p class="project-year">2026</p>
+            <p>A personal finance tracker that parses UPI transaction SMS messages. It integrates a MobileBERT-based ML model to automatically classify transactions and provides actionable spending insights through visualizations.</p>
+            <ul class="tech-stack">
+              <li>MobileBERT</li>
+              <li>Python</li>
+              <li>Machine Learning</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/Splood.png" alt="Splood app map interface and profile page" class="project-img" width="400" height="250">
+          <div class="project-content">
+            <h3>Splood (Location-Based Social Dining)</h3>
+            <p class="project-year">2026</p>
+            <p>A real-time social platform for finding nearby people to share meals. Engineered with a custom geolocation engine using the Haversine formula and OpenStreetMap APIs. Features a scalable backend with Firebase Firestore for live synchronization.</p>
+            <ul class="tech-stack">
+              <li>React</li>
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>Firebase</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="section-header">
+        <h2>Contact</h2>
+      </div>
+      <p class="contact-intro">I am always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+      
+      <div class="contact-container">
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Jane Doe">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="jane@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Hello, I'd like to talk about..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <p>Email: <a href="mailto:sanchaybalaiah30@gmail.com">sanchaybalaiah30@gmail.com</a></p>
+          <p>Phone: +91-7619317729</p>
+          <div class="social-links">
+            <a href="https://github.com/chotato" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/sai-sanchay-balaiah/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Sai Sanchay Balaiah. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
